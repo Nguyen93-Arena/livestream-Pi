@@ -1,0 +1,6 @@
+{
+  "name": "Pi Live Network",
+  "description": "A modern creator economy and livestream platform designed for the global Pi community, featuring live room simulations, community channels, leaderboards, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
